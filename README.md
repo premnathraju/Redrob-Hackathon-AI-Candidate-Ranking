@@ -72,7 +72,7 @@ Extra weight is assigned for evidence of:
 
 The system generates:
 
-submission.csv
+`submission.csv`
 
 Columns:
 
@@ -97,9 +97,10 @@ Submission file checks:
 
 ## Files
 
-* src/final_top100.py → Generates final submission
-* src/full_dataset_ranker.py → Candidate scoring and ranking
-* submission.csv → Final output
+* `src/full_dataset_ranker.py` → Candidate scoring and ranking
+* `src/final_top100.py` → Generates final submission
+* `src/check_submission.py` → Validates the generated submission
+* `submission.csv` → Final output
 
 ---
 
